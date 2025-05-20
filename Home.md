@@ -2,7 +2,6 @@
 
 ## 🧑‍💻 Autenticación
 
-### Endpoints
 
 | Método | Endpoint     | Descripción                         |
 |--------|--------------|-------------------------------------|
